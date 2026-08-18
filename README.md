@@ -1,6 +1,7 @@
 These Python scripts are to be ran from your terminal. 
 
 Open a Terminal window in the folder you store them, and use the following command:
+
 python3 [filename.py]
 
 To amend the locations for the weather forecast:
