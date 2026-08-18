@@ -4,6 +4,7 @@ Open a Terminal window in the folder you store them, and use the following comma
 python3 [filename.py]
 
 To amend the locations for the weather forecast:
+
   1. Go to BBC.co.uk/weather
   2. Search for a location of your choosing.
   3. In the URL, there will be a 7 digit number. This is a reference to your location. Copy it.
@@ -15,4 +16,5 @@ To amend the locations for the weather forecast:
 Feel free to amend the formatting for yourselves.
 
 Piping hot regards,
+
 Josh
